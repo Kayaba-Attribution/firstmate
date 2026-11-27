@@ -1,0 +1,28 @@
+
+The default interactive shell is now zsh.
+To update your account to use zsh, please run `chsh -s /bin/
+zsh`.
+For more details, please visit https://support.apple.com/kb/
+HT208050.
+bash-3.2$ treehouse get
+🌳 Setting up worktree...
+🌳 Entered worktree at ~/.no-mistakes/worktrees/f872f92d650a
+/01M8F3S89PY7DHF0BP2SKRTMWM/.live-validation/slow/pool/.tree
+house/project-f9a1e9/1/project. Type 'exit' to return.
+
+The default interactive shell is now zsh.
+To update your account to use zsh, please run `chsh -s /bin/
+zsh`.
+For more details, please visit https://support.apple.com/kb/
+HT208050.
+MacBookPro:project juangomez$ cd -- '~/.no-mi
+stakes/worktrees/f872f92d650a/01M8F3S89PY7DHF0BP2SKRTMWM/.li
+ve-validation/slow/pool/.treehouse/project-f9a1e9/1/project'
+MacBookPro:project juangomez$ export GOTMPDIR=/tmp/fm-live-s
+low/gotmp
+MacBookPro:project juangomez$ export COMPACT_ADVISER_DISABLE
+=1
+MacBookPro:project juangomez$ export FM_TASK_ID=live-slow
+MacBookPro:project juangomez$ . '/tmp/fm-live-slow+d3a79dbf7
+d171d1622968922bfab635368d15ff4e15f52b805d3907228c8d1d7/laun
+ch.s1795805468.87338.4692.sh'

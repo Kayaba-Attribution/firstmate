@@ -1,0 +1,13 @@
+$ bash bin/fm-spawn.sh live-invalid {run-worktree}/.live-validation/invalid/project 'codex --help' --mode local-only --yolo off --dispatch-override 'Disposable live Treehouse validation'
+FM_SPAWN_TREEHOUSE_TIMEOUT='invalid'
+elapsed=75.46s
+exit=1
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.live-validation/invalid/home
+notice: live-invalid ships mode=local-only while the standing posture for project is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+error: treehouse get did not enter an isolated worktree within 60s (last seen '{run-worktree}/.live-validation/invalid/project': it is the spawning project itself; spawning project '{run-worktree}/.live-validation/invalid/project'); inspect window primary:fm-live-invalid
+error: pane output after 'treehouse get': 🌳 Setting up worktree... | all 1 worktrees are in use or dirty (max_trees = 1). Run 'tr | eehouse status' to see details, or increase max_trees in tre | ehouse.toml | bash-3.2$
+hint: if treehouse was still creating a slot, raise FM_SPAWN_TREEHOUSE_TIMEOUT (seconds) and spawn again
+
+Treehouse status:
+base  main  (repository default)
+1     leased       ~/.no-mistakes/worktrees/f872f92d650a/01M8F3S89PY7DHF0BP2SKRTMWM/.live-validation/invalid/pool/.treehouse/project-90c046/1/project  (detached)

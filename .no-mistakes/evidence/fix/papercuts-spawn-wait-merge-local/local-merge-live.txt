@@ -1,0 +1,73 @@
+
+$ FM_HOME=<disposable> bin/fm-brief.sh local-task project --mode local-only
+scaffolded: {run-worktree}/.live-validation/merges/home/data/local-task/brief.md (ship, mode=local-only; replace {TASK} and {FIRSTMATE_SPEC})
+exit=0
+
+
+$ Direct approval of unnamed initial report
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+●  WATCHER DOWN - SUPERVISION IS OFF
+●  1 task(s) in flight, but no watcher has a fresh beacon (last beat: never, grace 300s).
+●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+●  This is a supervision warning only; the guarded operation WILL still run.
+●  repair missing watcher supervision with a foreground checkpoint: bin/fm-watch-checkpoint.sh --seconds 180.
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+error: missing or malformed local done head for task local-task; report readiness before approval
+exit=1
+
+
+$ Direct approval of named initial X without any reader
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+merged fm/local-task into local main (cacfb7a10f7fec4c808c2af6cf00a9a6173ce261 -> 45ec215) in {run-worktree}/.live-validation/merges/project
+exit=0
+
+{
+  "main": "45ec2157e8b4908dd48fc6990a88bf165bcf9583",
+  "files": "round X\n",
+  "clean": "",
+  "metadata": "kind=ship\nmode=local-only\nbranch=fm/local-task\nproject={run-worktree}/.live-validation/merges/project\nworktree={run-worktree}/.live-validation/merges/worker\nspawn_gen=live-1\n\nlocal_done_head=45ec2157e8b4908dd48fc6990a88bf165bcf9583\n"
+}
+
+$ production shared done-reader acceptance: done: ready in branch fm/local-task
+a replacement local-only done report must name its head
+exit=1
+
+
+$ Direct approval of named round Z after X landed, without reader
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+merged fm/local-task into local main (45ec2157e8b4908dd48fc6990a88bf165bcf9583 -> 01f5b22) in {run-worktree}/.live-validation/merges/project
+exit=0
+
+
+$ production shared done-reader acceptance: done: ready in branch fm/local-task at 7ba5a21a0f8be54d44c4252ebb8bda7391aa75fb
+exit=0
+
+
+$ production shared done-reader acceptance: done: ready in branch fm/local-task at 2a93394086f7a4edf2fc75c911544210c40cb387
+local-only done head could not be recorded or differs from the recorded, not yet landed head; revised work requires a new task/approval record
+exit=1
+
+
+$ Direct replacement of unlanded Y refuses
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+error: task local-task's done report could not be accepted: local-only done head could not be recorded or differs from the recorded, not yet landed head; revised work requires a new task/approval record
+exit=1
+
+
+$ Old named Y when worker HEAD is newer refuses
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+error: task local-task's done report could not be accepted: named head 7ba5a21a0f8be54d44c4252ebb8bda7391aa75fb is not this copy's HEAD 2a93394086f7a4edf2fc75c911544210c40cb387
+exit=1
+
+
+$ Restoring approved Y lands exactly Y
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+merged fm/local-task into local main (01f5b220c1bf89f7659c7468a17c32e7e8957719 -> 7ba5a21) in {run-worktree}/.live-validation/merges/project
+exit=0
+
+{
+  "main": "7ba5a21a0f8be54d44c4252ebb8bda7391aa75fb",
+  "files": "round Y\n",
+  "clean": "",
+  "metadata": "kind=ship\nmode=local-only\nbranch=fm/local-task\nproject={run-worktree}/.live-validation/merges/project\nworktree={run-worktree}/.live-validation/merges/worker\nspawn_gen=live-1\n\nlocal_done_head=7ba5a21a0f8be54d44c4252ebb8bda7391aa75fb\n"
+}

@@ -1,0 +1,28 @@
+$ bash bin/fm-spawn.sh live-slow {run-worktree}/.live-validation/slow/project 'codex --help' --mode local-only --yolo off --dispatch-override 'Disposable live Treehouse validation'
+FM_SPAWN_TREEHOUSE_TIMEOUT='80'
+elapsed=75.26s
+exit=0
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.live-validation/slow/home
+notice: live-slow ships mode=local-only while the standing posture for project is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+spawned live-slow harness=codex kind=ship mode=local-only yolo=off window=primary:fm-live-slow worktree={run-worktree}/.live-validation/slow/pool/.treehouse/project-f9a1e9/1/project
+
+Persisted public task metadata:
+window=primary:fm-live-slow
+endpoint_task_id=live-slow
+worktree={run-worktree}/.live-validation/slow/pool/.treehouse/project-f9a1e9/1/project
+project={run-worktree}/.live-validation/slow/project
+harness=codex
+kind=ship
+mode=local-only
+yolo=off
+branch=fm/live-slow
+tasktmp=/tmp/fm-live-slow
+model=default
+effort=default
+dispatch_override=Disposable live Treehouse validation
+spawn_gen=s1795805468.87338.4692
+
+Treehouse status:
+base  main  (repository default)
+1     in-use       ~/.no-mistakes/worktrees/f872f92d650a/01M8F3S89PY7DHF0BP2SKRTMWM/.live-validation/slow/pool/.treehouse/project-f9a1e9/1/project  (detached)
+                   bash (25002)

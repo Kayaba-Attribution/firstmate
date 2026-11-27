@@ -1,0 +1,33 @@
+$ bin/fm-crew-state.sh reader with named initial X
+state: done · source: status-log · ready in branch fm/reader at ab51377679aedb71ee83de2deafd92fa33f08963
+exit=0
+
+$ bin/fm-merge-local.sh reader
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+●  WATCHER DOWN - SUPERVISION IS OFF
+●  1 task(s) in flight, but no watcher has a fresh beacon (last beat: never, grace 300s).
+●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+●  This is a supervision warning only; the guarded operation WILL still run.
+●  repair missing watcher supervision with a foreground checkpoint: bin/fm-watch-checkpoint.sh --seconds 180.
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+merged fm/reader into local main (d3b1fef31dedba74bedf29106fa17a49044802ed -> ab51377) in {run-worktree}/.live-validation/public-reader/project
+exit=0
+
+$ bin/fm-crew-state.sh reader with stale unnamed report
+state: blocked · source: status-log · a replacement local-only done report must name its head
+exit=0
+
+$ bin/fm-crew-state.sh reader with named next-round Z
+state: done · source: status-log · ready in branch fm/reader at 30e71675a74ae9ee552865d405929d5ed5288be3
+exit=0
+
+$ bin/fm-crew-state.sh reader with replacement for unlanded Z
+state: blocked · source: status-log · local-only done head could not be recorded or differs from the recorded, not yet landed head; revised work requires a new task/approval record
+exit=0
+
+$ bin/fm-merge-local.sh reader lands reader-approved Z
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+merged fm/reader into local main (ab51377679aedb71ee83de2deafd92fa33f08963 -> 30e7167) in {run-worktree}/.live-validation/public-reader/project
+exit=0
+
+{"main": "30e71675a74ae9ee552865d405929d5ed5288be3", "result.txt": "genuine reader Z\n", "clean": ""}

@@ -1,0 +1,9 @@
+$ bash bin/fm-spawn.sh live-running {run-worktree}/.live-validation/running/project 'codex --help' --mode local-only --yolo off --dispatch-override 'Disposable live Treehouse validation'
+FM_SPAWN_TREEHOUSE_TIMEOUT='2'
+elapsed=6.95s
+exit=1
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.live-validation/running/home
+notice: live-running ships mode=local-only while the standing posture for project is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+error: treehouse get did not enter an isolated worktree within 2s (last seen '{run-worktree}/.live-validation/running/project': it is the spawning project itself; spawning project '{run-worktree}/.live-validation/running/project'); inspect window primary:fm-live-running
+error: pane output after 'treehouse get': 🌳 Setting up worktree...
+hint: if treehouse was still creating a slot, raise FM_SPAWN_TREEHOUSE_TIMEOUT (seconds) and spawn again
